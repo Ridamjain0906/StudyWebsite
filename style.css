@@ -1,0 +1,111 @@
+body{
+margin:0;
+font-family:Arial;
+background: radial-gradient(circle at top,rgb(82, 153, 162),rgb(161, 115, 58),rgb(203, 112, 112));
+background-repeat: no-repeat;
+
+color:white;
+}
+
+header{
+text-align:center;
+padding:40px;
+background-image:url("WhatsApp Image 2026-03-04 at 10.02.59 AM.jpeg");
+background-size:cover;
+background-repeat:no-repeat;
+}
+::selection{
+    color: chocolate;
+    background-color: black;
+}
+h1{
+font-size:100px;
+
+color:goldenrod;
+text-shadow:8px 3px 6px rgb(63, 237, 68);
+font-weight: 700;
+
+}
+h1::first-letter{
+
+    font-size: 140px;
+
+
+}
+p{
+    color:rgb(73, 10, 166);
+    text-shadow:3px 2px 6px red;
+}
+h4{
+    color:goldenrod;
+    text-shadow:3px 2px 6px rgb(61, 234, 81);
+    font-size: 50px;
+}
+nav{
+background:black;
+text-align:center;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:gold;
+}
+
+.subjects{
+text-align:center;
+padding:40px;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:rgb(33, 32, 32);
+padding:30px;
+width:150px;
+height: 200px;
+border-radius:10px;
+    color:goldenrod;
+    font-weight: 700;
+    margin-top: 10px;
+}
+img{
+    width: 150px;
+    height: 200px;
+    border-radius: 20px;
+}
+.card:hover{
+background:gold;
+}
+
+.pyq{
+text-align:center;
+padding-top:30px;
+background-color: rgb(77, 49, 49);
+
+}
+
+select{
+padding:10px;
+font-size:16px;
+width:100%;
+
+}
+
+footer{
+background:black;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}

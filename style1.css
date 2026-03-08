@@ -1,0 +1,50 @@
+h1{
+    color:rgb(170, 222, 74);
+    fonr-size:45px;
+    font-weight: 700;
+    margin-top: 5px;
+    
+}
+::selection{
+    color:brown;
+    background-color: antiquewhite;
+}
+body{
+    background-color: antiquewhite;
+}
+div{
+    background-color: black;
+    width:380px;
+    height: 520px;
+    border:8px solid rgb(162, 188, 98);
+    padding:40px;
+    box-shadow: 6px 4px 4px rgb(193,141,36);
+    margin:10px auto;
+    text-align: center;
+    padding-top: 30px;
+    margin-top:20px;
+    padding-bottom: 20px;
+}
+input{
+    display:block;
+    padding: 10px;
+    height:10px;
+    width:75%;
+    margin:8px auto
+}
+button:hover{
+    color:rgb(209, 37, 37);
+}
+button{
+    margin-top: 10px;
+    margin-right: 12px;
+    padding: 6px 12px;
+    width:40%;
+    
+}
+input:hover{
+    border:2px solid rgb(72, 225, 67);
+}
+label{
+    color:antiquewhite;
+}
